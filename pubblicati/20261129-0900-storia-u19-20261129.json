@@ -1,0 +1,23 @@
+{
+  "quando": "2026-11-29T09:00:00+01:00",
+  "dove": [
+    "ig_story",
+    "fb_story"
+  ],
+  "immagini": [
+    "media/20261129-0900-storia-u19-20261129.jpg"
+  ],
+  "didascalia": "",
+  "partita": {
+    "squadra": "U19",
+    "quando": "2026-11-29T17:30:00",
+    "casa": "Seles Gioiosa",
+    "ospite": "Futsal Club Filadelfia"
+  },
+  "esiti": {
+    "ig_story": "storia Instagram 18288635617293103",
+    "fb_story": "storia Facebook 2276499706240228"
+  },
+  "pubblicato_il": "2026-11-29T08:01:09.329Z",
+  "da": "sveglia"
+}
