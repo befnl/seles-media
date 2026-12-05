@@ -1,0 +1,23 @@
+{
+  "quando": "2026-12-05T08:30:00+01:00",
+  "dove": [
+    "ig_story",
+    "fb_story"
+  ],
+  "immagini": [
+    "media/20261205-0830-storia-u17-20261205.jpg"
+  ],
+  "didascalia": "",
+  "partita": {
+    "squadra": "U17",
+    "quando": "2026-12-05T14:30:00",
+    "casa": "Seles Gioiosa",
+    "ospite": "Accursi Football Academy"
+  },
+  "esiti": {
+    "ig_story": "storia Instagram 18017514065989585",
+    "fb_story": "storia Facebook 1977158907002641"
+  },
+  "pubblicato_il": "2026-12-05T07:31:02.912Z",
+  "da": "sveglia"
+}
