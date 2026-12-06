@@ -1,0 +1,23 @@
+{
+  "quando": "2026-12-06T09:00:00+01:00",
+  "dove": [
+    "ig_story",
+    "fb_story"
+  ],
+  "immagini": [
+    "media/20261206-0900-storia-c11-20261206.jpg"
+  ],
+  "didascalia": "",
+  "partita": {
+    "squadra": "C11",
+    "quando": "2026-12-06T14:30:00",
+    "casa": "San Costantino Calabro",
+    "ospite": "Seles Gioiosa"
+  },
+  "esiti": {
+    "ig_story": "storia Instagram 18162299680526012",
+    "fb_story": "storia Facebook 2440872826718627"
+  },
+  "pubblicato_il": "2026-12-06T08:00:58.498Z",
+  "da": "sveglia"
+}
