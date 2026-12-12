@@ -1,0 +1,17 @@
+{
+  "quando": "2026-12-12T09:00:00+01:00",
+  "dove": [
+    "ig_story",
+    "fb_story"
+  ],
+  "immagini": [
+    "media/20261212-0900-storia-u17-20261212.jpg"
+  ],
+  "didascalia": "",
+  "partita": {
+    "squadra": "U17",
+    "quando": "2026-12-12T15:00:00",
+    "casa": "Admo Pro Pellaro",
+    "ospite": "Seles Gioiosa"
+  }
+}
