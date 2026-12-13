@@ -1,0 +1,23 @@
+{
+  "quando": "2026-12-13T08:30:00+01:00",
+  "dove": [
+    "ig_story",
+    "fb_story"
+  ],
+  "immagini": [
+    "media/20261213-0830-storia-u19-20261213.jpg"
+  ],
+  "didascalia": "",
+  "partita": {
+    "squadra": "U19",
+    "quando": "2026-12-13T11:00:00",
+    "casa": "Polisportiva Cittanova",
+    "ospite": "Seles Gioiosa"
+  },
+  "esiti": {
+    "ig_story": "storia Instagram 17918976888504744",
+    "fb_story": "storia Facebook 1477943831115229"
+  },
+  "pubblicato_il": "2026-12-13T07:31:04.586Z",
+  "da": "sveglia"
+}
