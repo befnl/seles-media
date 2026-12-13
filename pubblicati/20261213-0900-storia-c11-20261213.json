@@ -1,0 +1,23 @@
+{
+  "quando": "2026-12-13T09:00:00+01:00",
+  "dove": [
+    "ig_story",
+    "fb_story"
+  ],
+  "immagini": [
+    "media/20261213-0900-storia-c11-20261213.jpg"
+  ],
+  "didascalia": "",
+  "partita": {
+    "squadra": "C11",
+    "quando": "2026-12-13T14:30:00",
+    "casa": "Seles Gioiosa",
+    "ospite": "Palermiti Girifalco"
+  },
+  "esiti": {
+    "ig_story": "storia Instagram 18112982978252740",
+    "fb_story": "storia Facebook 1116122824809660"
+  },
+  "pubblicato_il": "2026-12-13T08:01:01.213Z",
+  "da": "sveglia"
+}
