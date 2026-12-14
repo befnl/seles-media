@@ -1,0 +1,23 @@
+{
+  "quando": "2026-12-14T09:00:00+01:00",
+  "dove": [
+    "ig_story",
+    "fb_story"
+  ],
+  "immagini": [
+    "media/20261214-0900-storia-u15p-20261214.jpg"
+  ],
+  "didascalia": "",
+  "partita": {
+    "squadra": "U15P",
+    "quando": "2026-12-14T18:30:00",
+    "casa": "Seles Gioiosa Sq. B",
+    "ospite": "Academy Siderno"
+  },
+  "esiti": {
+    "ig_story": "storia Instagram 18113486942337488",
+    "fb_story": "storia Facebook 1913718296320884"
+  },
+  "pubblicato_il": "2026-12-14T08:01:04.564Z",
+  "da": "sveglia"
+}
