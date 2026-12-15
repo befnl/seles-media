@@ -1,0 +1,17 @@
+{
+  "quando": "2026-12-19T08:30:00+01:00",
+  "dove": [
+    "ig_story",
+    "fb_story"
+  ],
+  "immagini": [
+    "media/20261219-0830-storia-u17-20261219.jpg"
+  ],
+  "didascalia": "",
+  "partita": {
+    "squadra": "U17",
+    "quando": "2026-12-19T15:00:00",
+    "casa": "Polisportiva Leukos Lazzaro",
+    "ospite": "Seles Gioiosa"
+  }
+}
