@@ -1,0 +1,17 @@
+{
+  "quando": "2026-12-16T09:00:00+01:00",
+  "dove": [
+    "ig_story",
+    "fb_story"
+  ],
+  "immagini": [
+    "media/20261216-0900-storia-u17-20261216.jpg"
+  ],
+  "didascalia": "",
+  "partita": {
+    "squadra": "U17",
+    "quando": "2026-12-16T15:00:00",
+    "casa": "C.S.P.R. 94",
+    "ospite": "Seles Gioiosa"
+  }
+}
