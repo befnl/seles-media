@@ -1,0 +1,23 @@
+{
+  "quando": "2026-12-19T08:00:00+01:00",
+  "dove": [
+    "ig_story",
+    "fb_story"
+  ],
+  "immagini": [
+    "media/20261219-0800-storia-c11-20261219.jpg"
+  ],
+  "didascalia": "",
+  "partita": {
+    "squadra": "C11",
+    "quando": "2026-12-19T14:30:00",
+    "casa": "Mileto",
+    "ospite": "Seles Gioiosa"
+  },
+  "esiti": {
+    "ig_story": "storia Instagram 18093001352687538",
+    "fb_story": "storia Facebook 2244173489468225"
+  },
+  "pubblicato_il": "2026-12-19T07:01:06.337Z",
+  "da": "sveglia"
+}
