@@ -1,0 +1,17 @@
+{
+  "quando": "2026-12-19T09:00:00+01:00",
+  "dove": [
+    "ig_story",
+    "fb_story"
+  ],
+  "immagini": [
+    "media/20261219-0900-storia-c5-20261219.jpg"
+  ],
+  "didascalia": "",
+  "partita": {
+    "squadra": "C5",
+    "quando": "2026-12-19T15:30:00",
+    "casa": "Olimpia 2000",
+    "ospite": "Seles Gioiosa"
+  }
+}
