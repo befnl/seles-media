@@ -1,0 +1,17 @@
+{
+  "quando": "2026-12-21T08:30:00+01:00",
+  "dove": [
+    "ig_story",
+    "fb_story"
+  ],
+  "immagini": [
+    "media/20261221-0830-storia-u15-20261221.jpg"
+  ],
+  "didascalia": "",
+  "partita": {
+    "squadra": "U15",
+    "quando": "2026-12-21T15:00:00",
+    "casa": "Seles Gioiosa",
+    "ospite": "Ludos Vecchia Miniera"
+  }
+}
