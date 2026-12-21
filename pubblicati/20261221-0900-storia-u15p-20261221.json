@@ -1,0 +1,23 @@
+{
+  "quando": "2026-12-21T09:00:00+01:00",
+  "dove": [
+    "ig_story",
+    "fb_story"
+  ],
+  "immagini": [
+    "media/20261221-0900-storia-u15p-20261221.jpg"
+  ],
+  "didascalia": "",
+  "partita": {
+    "squadra": "U15P",
+    "quando": "2026-12-21T15:00:00",
+    "casa": "Roccella Sq. B",
+    "ospite": "Seles Gioiosa Sq. B"
+  },
+  "esiti": {
+    "ig_story": "storia Instagram 18195305764405419",
+    "fb_story": "storia Facebook 1817240442683020"
+  },
+  "pubblicato_il": "2026-12-21T08:01:01.814Z",
+  "da": "sveglia"
+}
